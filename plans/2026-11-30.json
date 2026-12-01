@@ -1,0 +1,97 @@
+{
+ "date": "2026-11-30",
+ "total": {
+  "kcal": [
+   1582,
+   1930
+  ],
+  "protein": [
+   162,
+   190
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g scrambled egg whites (about 1½ cups)",
+    "2 hard boiled eggs",
+    "1 fruit"
+   ],
+   "kcal": [
+    365,
+    365
+   ],
+   "protein": [
+    39,
+    39
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "Frary",
+   "items": [
+    "255 g Mojo Grilled Chicken (3 palms), marked halal",
+    "Half a plate of vegetables",
+    "100 g rice (5 heaped tablespoons)",
+    "2 tablespoons salsa",
+    "1 fruit"
+   ],
+   "kcal": [
+    612,
+    810
+   ],
+   "protein": [
+    51,
+    69
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop with water, between lunch and dinner"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "McConnell",
+   "items": [
+    "170 g grilled halal chicken (2 palms)",
+    "Half a plate of vegetables",
+    "100 g rice (5 heaped tablespoons)",
+    "2 tablespoons buffalo or marinara, after checking for alcohol"
+   ],
+   "kcal": [
+    485,
+    635
+   ],
+   "protein": [
+    48,
+    58
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "Frank",
+   "text": "170 g Grilled Chicken Breast, marked halal, same sides"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frank",
+   "text": "170 g Meyer Lemon and Sumac Roasted Chicken, marked halal, with vegetables and lemon, no rice"
+  }
+ ],
+ "note": ""
+}
