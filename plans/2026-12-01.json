@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-01",
+ "total": {
+  "kcal": [
+   1447,
+   1776
+  ],
+  "protein": [
+   162,
+   187
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (about 1½ cups)",
+    "2 Hard Boiled Eggs",
+    "1 serving of fruit"
+   ],
+   "kcal": [
+    365,
+    365
+   ],
+   "protein": [
+    39,
+    39
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "Frank",
+   "items": [
+    "225 g Grilled Chicken Breast (a bit over 2½ palms), marked halal; listed under Brunch",
+    "Half a plate of vegetables",
+    "100 g cooked rice (about 10 level tablespoons)",
+    "2 tablespoons (30 g) salsa"
+   ],
+   "kcal": [
+    592,
+    771
+   ],
+   "protein": [
+    53,
+    68
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop double rich chocolate whey with water, between lunch and dinner"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "McConnell",
+   "items": [
+    "170 g tuscan herb halal chicken (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "2 tablespoons (30 g) hot sauce, mustard or lemon"
+   ],
+   "kcal": [
+    370,
+    520
+   ],
+   "protein": [
+    46,
+    56
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "McConnell",
+   "text": "170 g roasted herb halal chicken (2 palms), marked halal, same sides"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast (2 palms), marked halal, same sides. It has less protein, so add a second scoop of whey"
+  }
+ ],
+ "note": ""
+}
