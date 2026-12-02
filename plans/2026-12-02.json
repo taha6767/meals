@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-02",
+ "total": {
+  "kcal": [
+   1522,
+   1771
+  ],
+  "protein": [
+   154,
+   181
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (about 1 1/2 cups)",
+    "2 Hard Boiled Eggs",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    350,
+    380
+   ],
+   "protein": [
+    37,
+    41
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "Frank (Brunch)",
+   "items": [
+    "225 g Grilled Chicken Breast (about 2 1/2 palms), marked halal",
+    "Half a plate of vegetables",
+    "100 g rice or potato if offered (about 10 level tablespoons)",
+    "2 tablespoons salsa, hot sauce or mustard"
+   ],
+   "kcal": [
+    642,
+    771
+   ],
+   "protein": [
+    53,
+    68
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop whey with water, between lunch and dinner"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "McConnell",
+   "items": [
+    "170 g Cajun Seared Salmon (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "Lemon or hot sauce"
+   ],
+   "kcal": [
+    410,
+    500
+   ],
+   "protein": [
+    40,
+    48
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "McConnell",
+   "text": "225 g Grilled Halal Chicken Shawarma, same sides"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast (2 palms), vegetables, 100 g rice"
+  }
+ ],
+ "note": ""
+}
