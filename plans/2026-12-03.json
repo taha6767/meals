@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-03",
+ "total": {
+  "kcal": [
+   1511,
+   1753
+  ],
+  "protein": [
+   154,
+   182
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (3 scoops, about 1.5 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    515,
+    560
+   ],
+   "protein": [
+    45,
+    48
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "Frank",
+   "items": [
+    "170 g Grilled Chicken Breast (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "100 g rice or potato (about 10 level tablespoons)",
+    "Salsa or hot sauce"
+   ],
+   "kcal": [
+    515,
+    612
+   ],
+   "protein": [
+    41,
+    53
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Frank",
+   "items": [
+    "170 g Marinated Chicken for Ramen (2 palms), marked halal, taken plain on a plate, no broth",
+    "Half a plate of raw or steamed vegetables from the ramen bar (bok choy, sprouts, scallions)",
+    "Hot sauce or lemon, no rice or noodles"
+   ],
+   "kcal": [
+    361,
+    461
+   ],
+   "protein": [
+    44,
+    57
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "McConnell",
+   "text": "170 g grilled halal chicken, same sides"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast, vegetables, no rice"
+  }
+ ],
+ "note": "No salmon today since it was on yesterday's plan. Skip the ramen broths: one is pork."
+}
