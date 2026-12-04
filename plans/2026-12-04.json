@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-04",
+ "total": {
+  "kcal": [
+   1505,
+   1765
+  ],
+  "protein": [
+   162,
+   186
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (about 1.5 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    540,
+    600
+   ],
+   "protein": [
+    44,
+    48
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "McConnell",
+   "items": [
+    "170 g grilled halal chicken (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "100 g rice (about 5 heaped tablespoons)",
+    "2 tablespoons salsa or hot sauce"
+   ],
+   "kcal": [
+    505,
+    605
+   ],
+   "protein": [
+    48,
+    58
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "McConnell",
+   "items": [
+    "170 g grilled halal chicken (2 palms), marked halal",
+    "Half a plate of plain steamed or raw vegetables, no dressing",
+    "Hot sauce or lemon",
+    "No rice or potato"
+   ],
+   "kcal": [
+    340,
+    440
+   ],
+   "protein": [
+    46,
+    56
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast (2 palms), same sides; listed fattier, about 560-650 kcal"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast (2 palms), plain vegetables, hot sauce; about 490-540 kcal"
+  }
+ ],
+ "note": "No salmon on today's menus. McConnell's chicken has no published nutrition, so it is estimated."
+}
