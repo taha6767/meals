@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-05",
+ "total": {
+  "kcal": [
+   1380,
+   1635
+  ],
+  "protein": [
+   148,
+   170
+  ]
+ },
+ "meals": [
+  {
+   "name": "Brunch",
+   "hall": "McConnell",
+   "items": [
+    "170 g salmon (2 palms), marked halal",
+    "Egg-white omelet from the made-to-order station: 340 g egg whites (about 2 cups) with vegetables, no meat or cheese",
+    "100 g rice or potato if offered (5 heaped tablespoons)",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    725,
+    880
+   ],
+   "protein": [
+    76,
+    88
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with brunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "McConnell",
+   "items": [
+    "170 g grilled halal chicken (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "100 g rice (5 heaped tablespoons)",
+    "2 tablespoons salsa, hot sauce or lemon"
+   ],
+   "kcal": [
+    535,
+    635
+   ],
+   "protein": [
+    48,
+    58
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Brunch",
+   "hall": "Frary",
+   "text": "4-5 scoops Scrambled Egg Whites, 2 Hard Boiled Eggs, 1 cup oatmeal, fruit; about 625-670 kcal, so add 100 g rice at dinner"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast (2 palms), vegetables, salsa, no rice; listed fattier"
+  }
+ ],
+ "note": "Salmon today, marked halal at McConnell brunch. Skip Frary's Halal Burger Bar: the hall's own halal flag says No. Frank has no menu today. McConnell lists no nutrition, so it is estimated."
+}
