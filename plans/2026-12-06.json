@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-06",
+ "total": {
+  "kcal": [
+   1454,
+   1620
+  ],
+  "protein": [
+   160,
+   184
+  ]
+ },
+ "meals": [
+  {
+   "name": "Brunch",
+   "hall": "McConnell",
+   "items": [
+    "170 g veracruz style tilapia (2 palms), marked halal, with its veracruz sauce",
+    "Egg-white omelet from the made-to-order station: 340 g egg whites (about 2 cups) with vegetables, no ham or cheese",
+    "100 g rice or potato if offered (5 heaped tablespoons)",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    640,
+    760
+   ],
+   "protein": [
+    78,
+    92
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "2 scoops chocolate whey with water: 1 mid-morning, 1 with brunch"
+   ],
+   "kcal": [
+    240,
+    240
+   ],
+   "protein": [
+    48,
+    48
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Frary",
+   "items": [
+    "170 g Grilled Halal Chicken Breast (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "2 tablespoons salsa, hot sauce or lemon",
+    "No rice or potato"
+   ],
+   "kcal": [
+    574,
+    620
+   ],
+   "protein": [
+    34,
+    44
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Brunch",
+   "hall": "Frary",
+   "text": "340-425 g Scrambled Egg Whites (2 to 2.5 cups), 2 Hard Boiled Eggs, 1 cup oatmeal, fruit; about 625-670 kcal and 55-64 g protein"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Hoch",
+   "text": "3 Cage Free Hard Cooked Eggs, half a plate of vegetables, 100 g rice; about 410 kcal and 22 g protein, so lower in protein"
+  }
+ ],
+ "note": "No salmon today (had it twice this week, including yesterday). Ask if the veracruz sauce has wine. Skip Frank's Crispy Chicken Thigh: its halal flag says No. McConnell lists no nutrition, so brunch is estimated."
+}
