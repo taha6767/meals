@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-07",
+ "total": {
+  "kcal": [
+   1480,
+   1781
+  ],
+  "protein": [
+   149,
+   173
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (about 1.5 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    520,
+    580
+   ],
+   "protein": [
+    44,
+    48
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "McConnell",
+   "items": [
+    "170 g halal grilled chicken with grilled lemons (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "85 g rice (about 4 heaped tablespoons)",
+    "Squeeze the grilled lemon, or 2 tablespoons salsa"
+   ],
+   "kcal": [
+    488,
+    618
+   ],
+   "protein": [
+    48,
+    58
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Frank",
+   "items": [
+    "140 g Grilled Chicken Breast (a bit under 2 palms), marked halal",
+    "Half a plate of vegetables",
+    "2 tablespoons salsa, hot sauce or lemon",
+    "No rice or potato"
+   ],
+   "kcal": [
+    352,
+    463
+   ],
+   "protein": [
+    33,
+    43
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "Frank",
+   "text": "170 g Grilled Chicken Breast (2 palms) at brunch, same sides"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "McConnell",
+   "text": "140 g grilled halal chicken, half a plate of vegetables, salsa or lemon, no rice"
+  }
+ ],
+ "note": "No salmon today: already had it twice in the last six days. Skip Frary's Halal Burger Bar (the hall's own halal flag says No) and the shrimp scampi at Frank and Collins (wine). McConnell lists no nutrition, so lunch is estimated."
+}
