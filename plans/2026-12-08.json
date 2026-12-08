@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-08",
+ "total": {
+  "kcal": [
+   1532,
+   1748
+  ],
+  "protein": [
+   144,
+   170
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "3 scoops Scrambled Egg Whites (255 g, about 1 1/2 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    550,
+    610
+   ],
+   "protein": [
+    44,
+    48
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "Frank (brunch)",
+   "items": [
+    "170 g Grilled Chicken Breast (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "100 g rice or potato (about 5 heaped tablespoons)",
+    "2 tablespoons salsa or hot sauce"
+   ],
+   "kcal": [
+    545,
+    642
+   ],
+   "protein": [
+    41,
+    53
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Frary",
+   "items": [
+    "170 g Protein Add On - Sauteed Shrimp (2 palms), shellfish, not marked halal",
+    "Half a plate of vegetables, no rice or potato",
+    "2 tablespoons salsa, hot sauce or lemon"
+   ],
+   "kcal": [
+    317,
+    376
+   ],
+   "protein": [
+    35,
+    45
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "McConnell",
+   "text": "170 g grilled halal harrisa chicken (2 palms), same sides; no published nutrition, estimated similar"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "McConnell",
+   "text": "170 g tuscan herb halal chicken (2 palms), marked halal, vegetables and lemon or hot sauce; about 100 kcal more"
+  }
+ ],
+ "note": "No salmon on today's menus. Dinner shrimp is not marked halal; use the McConnell backup for a halal-labelled dinner. Skip Frary's ravioli (pork) and Hoch's Alfredo shrimp and tuna salad."
+}
