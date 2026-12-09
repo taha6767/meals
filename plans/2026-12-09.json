@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-09",
+ "total": {
+  "kcal": [
+   1510,
+   1790
+  ],
+  "protein": [
+   152,
+   172
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "3 scoops Scrambled Egg Whites (255 g, about 1 1/2 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    550,
+    610
+   ],
+   "protein": [
+    44,
+    48
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "McConnell",
+   "items": [
+    "170 g za'atar grilled halal chicken (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "85 g rice (about 4 heaped tablespoons)",
+    "2 tablespoons salsa, hot sauce or lemon"
+   ],
+   "kcal": [
+    520,
+    620
+   ],
+   "protein": [
+    48,
+    58
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "McConnell",
+   "items": [
+    "170 g blackened catfish (2 palms), fish, not labelled halal",
+    "Half a plate of vegetables, no rice or potato",
+    "Lemon or hot sauce"
+   ],
+   "kcal": [
+    320,
+    440
+   ],
+   "protein": [
+    36,
+    42
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "Frary",
+   "text": "225 g Huli Huli Chicken (about 2 1/2 palms), marked halal, same sides"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "McConnell",
+   "text": "170 g grilled halal chicken (2 palms), marked halal, vegetables and lemon or hot sauce; about 60 kcal more"
+  }
+ ],
+ "note": "No salmon today. For a halal-labelled dinner use the chicken backup. Skip Frank's Crispy Chicken Thigh (halal flag says No), Collins' cod and poke bowl (wine). McConnell lists no nutrition, so it is estimated."
+}
