@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-10",
+ "total": {
+  "kcal": [
+   1520,
+   1720
+  ],
+  "protein": [
+   149,
+   169
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (about 1 1/2 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    520,
+    580
+   ],
+   "protein": [
+    45,
+    48
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "McConnell",
+   "items": [
+    "170 g grilled halal chicken (2 palms), marked halal",
+    "100 g rice (5 heaped tablespoons)",
+    "Half a plate of vegetables",
+    "2 tablespoons salsa or hot sauce"
+   ],
+   "kcal": [
+    535,
+    635
+   ],
+   "protein": [
+    48,
+    58
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Hoch",
+   "items": [
+    "140 g Poke Salmon (about 1 1/2 palms), fish, not labelled halal",
+    "Half a plate of raw vegetables",
+    "Lemon, no rice"
+   ],
+   "kcal": [
+    345,
+    385
+   ],
+   "protein": [
+    32,
+    39
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "Frary",
+   "text": "170 g Tandoori Chicken (2 palms), marked halal, same sides"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frank",
+   "text": "170 g Marinated Chicken for Ramen (2 palms), marked halal, with vegetables and no noodles"
+  }
+ ],
+ "note": "Salmon today at Hoch: ask if the poke sauce has wine. Skip Frary's Halal Pollo Asada (halal flag says No) and Collins' prawns (cognac). McConnell lists no nutrition, so lunch is estimated."
+}
