@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-11",
+ "total": {
+  "kcal": [
+   1534,
+   1710
+  ],
+  "protein": [
+   140,
+   160
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (about 1 1/2 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    515,
+    560
+   ],
+   "protein": [
+    44,
+    47
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "McConnell",
+   "items": [
+    "170 g lemon pepper grilled halal chicken (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "85 g rice (about 8 level tablespoons)",
+    "2 tablespoons salsa"
+   ],
+   "kcal": [
+    500,
+    600
+   ],
+   "protein": [
+    48,
+    58
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Frary",
+   "items": [
+    "115 g Grilled Halal Chicken Breast (about 1 1/3 palms), marked halal",
+    "Half a plate of vegetables",
+    "Hot sauce or salsa, no rice or potato"
+   ],
+   "kcal": [
+    399,
+    430
+   ],
+   "protein": [
+    24,
+    31
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "Hoch",
+   "text": "170 g Garlic Shrimp (2 palms), not marked halal; ask if the soy marinade has wine. Same sides"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "McConnell",
+   "text": "170 g spicy shrimp (2 palms), not marked halal, with half a plate of vegetables"
+  }
+ ],
+ "note": "No salmon today (you had it yesterday). Skip Frary's Cajun shrimp (wine) and fish tacos (beer), and Malott's chowder (pancetta). Frank has no menu. McConnell lists no nutrition, so lunch is estimated."
+}
