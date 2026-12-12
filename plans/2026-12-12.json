@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-12",
+ "total": {
+  "kcal": [
+   1410,
+   1720
+  ],
+  "protein": [
+   154,
+   178
+  ]
+ },
+ "meals": [
+  {
+   "name": "Brunch",
+   "hall": "Frary",
+   "items": [
+    "340 g Scrambled Egg Whites (4 scoops, about 2 cups)",
+    "2 Hard Boiled Eggs",
+    "170 g Butter Chicken (2 palms, sauce included), marked halal; take mostly chicken, little sauce",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    825,
+    955
+   ],
+   "protein": [
+    72,
+    81
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with brunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "McConnell",
+   "items": [
+    "225 g grilled halal chicken (a bit over 2 1/2 palms), marked halal",
+    "Half a plate of vegetables, no rice or potato",
+    "2 tablespoons salsa, hot sauce or lemon"
+   ],
+   "kcal": [
+    465,
+    645
+   ],
+   "protein": [
+    58,
+    73
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Brunch",
+   "hall": "Hoch",
+   "text": "2 cups Cage Free Egg Whites, 3 hard-boiled eggs, 1 1/2 cups oatmeal, 2 pieces of fruit; about 870 kcal and 75-80 g protein (protein estimated)"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Malott",
+   "text": "Poke bowl (tuna, not marked halal), ask for no mayonnaise; listed at 540 kcal, protein not listed and likely lower"
+  }
+ ],
+ "note": "No salmon on today's menus. Only McConnell lists a halal dish at dinner, with no nutrition, so dinner is estimated. Frank has no menu. Skip Frary's omelet bar mix (ham, bacon)."
+}
