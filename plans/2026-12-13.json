@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-13",
+ "total": {
+  "kcal": [
+   1441,
+   1740
+  ],
+  "protein": [
+   151,
+   170
+  ]
+ },
+ "meals": [
+  {
+   "name": "Brunch",
+   "hall": "Frary",
+   "items": [
+    "425 g Scrambled Egg Whites (5 scoops, about 2 1/2 cups)",
+    "2 Hard Boiled Eggs",
+    "2 cups Pozole with Chicken, marked halal",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    856,
+    985
+   ],
+   "protein": [
+    77,
+    84
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with brunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Hoch",
+   "items": [
+    "225 g Grilled Salmon (a bit over 2 1/2 palms; may take 2 pieces), fish, not labelled halal",
+    "Half a plate of vegetables, no rice or potato",
+    "Lemon or hot sauce"
+   ],
+   "kcal": [
+    465,
+    635
+   ],
+   "protein": [
+    50,
+    62
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Brunch",
+   "hall": "Hoch",
+   "text": "2 cups Cage Free Egg Whites, 3 hard-boiled eggs, 1 1/2 cups oatmeal, 2 pieces of fruit; about 870 kcal and 75-80 g protein (protein estimated)"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast (2 palms), marked halal, with half a plate of vegetables and hot sauce; similar kcal, about 15-20 g less protein"
+  }
+ ],
+ "note": "Salmon numbers are estimated. For a halal-labelled dinner use the Frary backup. Skip Frary's sushi burrito and ahi tuna (mirin, a rice wine) and omelet bar mix (ham, bacon). Frank has no menu."
+}
