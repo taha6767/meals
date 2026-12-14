@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-14",
+ "total": {
+  "kcal": [
+   1470,
+   1825
+  ],
+  "protein": [
+   143,
+   170
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (3 scoops, about 1 1/2 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    515,
+    580
+   ],
+   "protein": [
+    44,
+    48
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "McConnell",
+   "items": [
+    "200 g mediterranean halal grilled chicken (about 2 1/3 palms), marked halal",
+    "Half a plate of vegetables",
+    "100 g rice (about 5 heaped tablespoons)",
+    "2 tablespoons salsa, hot sauce or lemon"
+   ],
+   "kcal": [
+    495,
+    695
+   ],
+   "protein": [
+    53,
+    67
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Frary",
+   "items": [
+    "115 g Grilled Halal Chicken Breast (about 1 1/3 palms), marked halal",
+    "Half a plate of vegetables, no rice or potato",
+    "Hot sauce or lemon"
+   ],
+   "kcal": [
+    340,
+    430
+   ],
+   "protein": [
+    22,
+    31
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast (2 palms), marked halal, same sides; about 20 g less protein"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Hoch",
+   "text": "3 Cage Free Hard Cooked Eggs with half a plate of vegetables; no other hall lists a halal dish at dinner"
+  }
+ ],
+ "note": "Only smoked salmon is listed today, so salmon is skipped. McConnell lists no nutrition, so lunch is estimated. Skip the omelet bar mix at Frary and the meat lovers eggs at McConnell (ham, bacon). Frank has no menu posted."
+}
