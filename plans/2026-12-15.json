@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-15",
+ "total": {
+  "kcal": [
+   1526,
+   1770
+  ],
+  "protein": [
+   154,
+   180
+  ]
+ },
+ "meals": [
+  {
+   "name": "Breakfast",
+   "hall": "Frary",
+   "items": [
+    "255 g Scrambled Egg Whites (about 1 1/2 cups)",
+    "2 Hard Boiled Eggs",
+    "1 cup oatmeal",
+    "1 piece of fruit"
+   ],
+   "kcal": [
+    540,
+    620
+   ],
+   "protein": [
+    44,
+    48
+   ]
+  },
+  {
+   "name": "Whey",
+   "hall": "",
+   "items": [
+    "1 scoop chocolate whey with water, mid-morning or with lunch"
+   ],
+   "kcal": [
+    120,
+    120
+   ],
+   "protein": [
+    24,
+    24
+   ]
+  },
+  {
+   "name": "Lunch",
+   "hall": "McConnell",
+   "items": [
+    "170 g lemon and garlic grilled halal chicken (2 palms), marked halal",
+    "Half a plate of vegetables",
+    "100 g rice (about 10 level tablespoons)",
+    "2 tablespoons salsa, lemon or hot sauce"
+   ],
+   "kcal": [
+    535,
+    635
+   ],
+   "protein": [
+    48,
+    58
+   ]
+  },
+  {
+   "name": "Dinner",
+   "hall": "Frary",
+   "items": [
+    "170 g Protein Add On - Grilled Chicken Breast (2 palms), marked halal",
+    "Half a plate of vegetables, no rice or potato",
+    "2 tablespoons salsa, mustard or hot sauce"
+   ],
+   "kcal": [
+    331,
+    395
+   ],
+   "protein": [
+    38,
+    50
+   ]
+  }
+ ],
+ "backups": [
+  {
+   "meal": "Lunch",
+   "hall": "Hoch",
+   "text": "170 g Seasoned Shrimp (2 palms), shellfish, not marked halal, same sides; skip the tuna salad (mayonnaise)"
+  },
+  {
+   "meal": "Dinner",
+   "hall": "Frary",
+   "text": "170 g Grilled Halal Chicken Breast (2 palms), vegetables, no sauce; it is listed fattier"
+  }
+ ],
+ "note": "No salmon today: McConnell's only salmon is creamy, so it is skipped (you had salmon twice this week already). McConnell lists no nutrition, so lunch is estimated. Skip Frary's omelet bar mix (bacon, ham). Frank has no menu posted."
+}
